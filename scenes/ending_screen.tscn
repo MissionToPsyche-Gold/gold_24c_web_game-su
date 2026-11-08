@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://bg0mqixdru5xb"]
+
+[ext_resource type="Script" uid="uid://bxntwiyhbsjlx" path="res://Scripts/ending_screen.gd" id="1_t4ahs"]
+[ext_resource type="Texture2D" uid="uid://c25m2h1q4tf20" path="res://assets/sprites/Psyche main menu.jpg" id="2_t4ahs"]
+[ext_resource type="FontFile" uid="uid://k72vhmkoqk44" path="res://assets/fonts/GeistPixel.ttf" id="3_0joeg"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_waljl"]
+font = ExtResource("3_0joeg")
+
+[node name="EndingScreen" type="Control" unique_id=2042186308]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_t4ahs")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1766418585]
+layout_mode = 0
+offset_right = 1080.0
+offset_bottom = 1080.0
+texture = ExtResource("2_t4ahs")
+stretch_mode = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1763446287]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=1708109678]
+layout_mode = 2
+text = "Congratulations, you reached Psyche!"
+label_settings = SubResource("LabelSettings_waljl")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=1251512843]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_0joeg")
+text = "Return to Main Menu"
+
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_button_pressed"]
