@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bsolmtou7uc7v"]
+
+[ext_resource type="Texture2D" uid="uid://cjk3yt3x4214p" path="res://assets/sprites/rocket_placeholder.png" id="1_wbtlb"]
+
+[node name="PlayerShip" type="Node2D" unique_id=1469020514]
+
+[node name="Rocket" type="Sprite2D" parent="." unique_id=953333846]
+texture_filter = 1
+texture = ExtResource("1_wbtlb")

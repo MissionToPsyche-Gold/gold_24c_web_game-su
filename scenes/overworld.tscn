@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://8ja70oy7w4vv" path="res://assets/sprites/planets/mars.png" id="4_qjxaj"]
 [ext_resource type="Texture2D" uid="uid://e1bss37ha1hp" path="res://assets/sprites/planets/psyche.png" id="5_e184d"]
 [ext_resource type="Texture2D" uid="uid://ge7hj6bv0ry0" path="res://assets/sprites/planets/jupiter.png" id="6_nesqq"]
+[ext_resource type="PackedScene" uid="uid://bsolmtou7uc7v" path="res://scenes/player_ship.tscn" id="7_fkyvp"]
 
 [node name="Overworld" type="Node2D" unique_id=1536926488]
 
@@ -45,6 +46,9 @@ position = Vector2(574, 233)
 [node name="Sprite2D" parent="Jupiter" index="0" unique_id=824349394]
 scale = Vector2(1, 1)
 texture = ExtResource("6_nesqq")
+
+[node name="PlayerShip" parent="." unique_id=1469020514 instance=ExtResource("7_fkyvp")]
+position = Vector2(66.96826, 164.01295)
 
 [editable path="Earth"]
 [editable path="Moon_Earth"]
