@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cb66ux8nmsbc4"]
+
+[ext_resource type="Texture2D" uid="uid://5374ufqpsx03" path="res://assets/sprites/overworld_space_background.jpg" id="1_m1b5j"]
+
+[node name="Overworld" type="Node2D" unique_id=1536926488]
+
+[node name="OverworldSpaceBackground" type="Sprite2D" parent="." unique_id=1895606864]
+scale = Vector2(0.32, 0.32)
+texture = ExtResource("1_m1b5j")
+centered = false
