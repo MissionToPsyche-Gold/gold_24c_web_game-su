@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://b7ylkilexwuel"]
+
+[ext_resource type="PackedScene" uid="uid://cuvw7xyxo3qun" path="res://scenes/return_button.tscn" id="1_0k8yf"]
+
+[node name="Node2D" type="Node2D" unique_id=1125904588]
+
+[node name="Label" type="Label" parent="." unique_id=69246780]
+offset_left = 252.0
+offset_top = 171.0
+offset_right = 384.0
+offset_bottom = 220.0
+text = "JUPITER MISSION
+"
+
+[node name="Button" parent="." unique_id=1651289191 instance=ExtResource("1_0k8yf")]
+offset_left = 11.0
+offset_top = 321.0
+offset_right = 73.0
+offset_bottom = 352.0

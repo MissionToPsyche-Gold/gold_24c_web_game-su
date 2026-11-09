@@ -12,7 +12,7 @@ func _process(delta: float) -> void:
 
 #Below will move the scene to the selected filepath to another scene
 func _on_start_pressed() -> void:
-	get_tree().change_scene_to_file("res://scenes/main.tscn")
+	get_tree().change_scene_to_file("res://scenes/overworld.tscn")
 
 #We'll figure this one out later
 func _on_options_pressed() -> void:
