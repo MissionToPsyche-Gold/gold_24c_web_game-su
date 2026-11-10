@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://dm6piqt5y3485" path="res://Scripts/main_menu.gd" id="1_ekxnf"]
 [ext_resource type="Texture2D" uid="uid://c25m2h1q4tf20" path="res://assets/sprites/Psyche main menu.jpg" id="1_l6cm7"]
 [ext_resource type="FontFile" uid="uid://k72vhmkoqk44" path="res://assets/fonts/GeistPixel.ttf" id="3_bqqt6"]
-[ext_resource type="AudioStream" uid="uid://datoeu6a5b65n" path="res://assets/audio/denis-pavlov-music-light-bossa-nova-jazz-seaside-cafe-music-207166.mp3" id="4_wu84c"]
+[ext_resource type="AudioStream" uid="uid://datoeu6a5b65n" path="res://assets/audio/main_menu_music.mp3" id="4_wu84c"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ktqes"]
 texture = ExtResource("1_l6cm7")

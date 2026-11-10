@@ -8,7 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://e1bss37ha1hp" path="res://assets/sprites/planets/psyche.png" id="5_e184d"]
 [ext_resource type="Texture2D" uid="uid://ge7hj6bv0ry0" path="res://assets/sprites/planets/jupiter.png" id="6_nesqq"]
 [ext_resource type="PackedScene" uid="uid://bsolmtou7uc7v" path="res://scenes/player_ship.tscn" id="7_fkyvp"]
-[ext_resource type="AudioStream" uid="uid://dtj6ffywrirt8" path="res://assets/audio/alexzavesa-space-ambient-lounge-106855.mp3" id="9_e184d"]
+[ext_resource type="AudioStream" uid="uid://dtj6ffywrirt8" path="res://assets/audio/overworld_music.mp3" id="9_e184d"]
 
 [node name="Overworld" type="Node2D" unique_id=1536926488]
 
@@ -47,6 +47,7 @@ scale = Vector2(0.2, 0.2)
 
 [node name="TextureButton" parent="Psyche" index="0" unique_id=2084210331]
 texture_normal = ExtResource("5_e184d")
+scene_name = "ending_screen"
 
 [node name="Jupiter" parent="." unique_id=1549939700 instance=ExtResource("2_eab5i")]
 position = Vector2(496, 198.00002)
