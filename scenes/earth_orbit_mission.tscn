@@ -19,3 +19,13 @@ offset_left = -234.0
 offset_top = 155.0
 offset_right = -172.0
 offset_bottom = 186.0
+
+[node name="Fact" type="Label" parent="." unique_id=2016600260]
+custom_minimum_size = Vector2(100, 100)
+offset_left = 159.0
+offset_top = 228.0
+offset_right = 495.0
+offset_bottom = 328.0
+text = "The Earth has thousands of satellites orbiting all at once, many being man-made and millions being smaller than a tennis ball"
+horizontal_alignment = 1
+autowrap_mode = 2
