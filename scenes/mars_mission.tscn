@@ -1,8 +1,15 @@
 [gd_scene format=3 uid="uid://bgtiaa66jiqfc"]
 
 [ext_resource type="PackedScene" uid="uid://cuvw7xyxo3qun" path="res://scenes/return_button.tscn" id="1_atrsn"]
+[ext_resource type="PackedScene" uid="uid://dqq3cofwertlu" path="res://scenes/text_box.tscn" id="2_q6cy7"]
 
 [node name="Node2D" type="Node2D" unique_id=1407172664]
+
+[node name="Button" parent="." unique_id=1651289191 instance=ExtResource("1_atrsn")]
+offset_left = 19.0
+offset_top = 312.0
+offset_right = 81.0
+offset_bottom = 343.0
 
 [node name="Label" type="Label" parent="." unique_id=76562206]
 offset_left = 260.0
@@ -13,18 +20,11 @@ text = "Mars Mission"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Button" parent="." unique_id=1651289191 instance=ExtResource("1_atrsn")]
-offset_left = 19.0
-offset_top = 312.0
-offset_right = 81.0
-offset_bottom = 343.0
-
-[node name="Fact" type="Label" parent="." unique_id=204443294]
-custom_minimum_size = Vector2(100, 100)
-offset_left = 185.0
-offset_top = 251.0
-offset_right = 447.0
-offset_bottom = 351.0
-text = "Mars is home to the largest mountain in the solar system: Olympus Mons"
+[node name="TextBox" parent="." unique_id=1194535572 instance=ExtResource("2_q6cy7")]
+offset_left = 132.0
+offset_top = 253.0
+offset_right = 495.0
+offset_bottom = 353.0
 horizontal_alignment = 1
-autowrap_mode = 2
+text_options = Array[String](["Mars is home to the largest mountain in the solar system: Olympus Mons", "Mars has two tiny moons; Phobos and Deimos", "Mars is named after the Roman god Mars, who is the God of War!", "Mars is likely to be the first non-Earth planet humans will walk on!"])
+is_random = true

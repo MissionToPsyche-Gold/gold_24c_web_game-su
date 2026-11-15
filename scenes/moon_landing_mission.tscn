@@ -1,8 +1,15 @@
 [gd_scene format=3 uid="uid://cs1tcsjdeivvd"]
 
 [ext_resource type="PackedScene" uid="uid://cuvw7xyxo3qun" path="res://scenes/return_button.tscn" id="1_evhmm"]
+[ext_resource type="PackedScene" uid="uid://dqq3cofwertlu" path="res://scenes/text_box.tscn" id="2_dcm5u"]
 
 [node name="Node2D" type="Node2D" unique_id=1407172664]
+
+[node name="Button" parent="." unique_id=1651289191 instance=ExtResource("1_evhmm")]
+offset_left = 19.0
+offset_top = 312.0
+offset_right = 81.0
+offset_bottom = 343.0
 
 [node name="Label" type="Label" parent="." unique_id=76562206]
 offset_left = 260.0
@@ -13,18 +20,18 @@ text = "Moon Landing Mission"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Button" parent="." unique_id=1651289191 instance=ExtResource("1_evhmm")]
-offset_left = 19.0
-offset_top = 312.0
-offset_right = 81.0
-offset_bottom = 343.0
-
-[node name="Fact" type="Label" parent="." unique_id=315330588]
-custom_minimum_size = Vector2(100, 100)
-offset_left = 175.0
-offset_top = 251.0
-offset_right = 511.0
-offset_bottom = 349.0
-text = "Footprints from the moon landing can still be seen to this day!"
+[node name="TextBox" parent="." unique_id=1194535572 instance=ExtResource("2_dcm5u")]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 180.0
+offset_top = 250.0
+offset_right = 512.0
+offset_bottom = 350.0
+grow_horizontal = 2
+grow_vertical = 2
 horizontal_alignment = 1
-autowrap_mode = 2
+text_options = Array[String](["Footprints from the moon landing can still be seen to this day!", "The moon always faces the Earth, which means it is tidally locked!", "The moon is theorized to be the aftermath of a large collision between Earth and another planet!", "Moonlight is actually just sunlight bouncing off the moon"])
+is_random = true
