@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://d3ajmjs5t6n7f"]
+
+[ext_resource type="Texture2D" uid="uid://cmk425t1eus7p" path="res://assets/sprites/ui/psyche_insignia.png" id="1_2xych"]
+
+[node name="PsycheLogoMargins" type="MarginContainer" unique_id=609851398]
+texture_filter = 2
+custom_minimum_size = Vector2(32, 32)
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="PsycheLogo" type="TextureRect" parent="." unique_id=16945547]
+texture_filter = 4
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+texture = ExtResource("1_2xych")
+expand_mode = 1
+stretch_mode = 5
