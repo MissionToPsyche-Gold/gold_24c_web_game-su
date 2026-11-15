@@ -11,5 +11,6 @@ modulate = Color(1.353256, 1.353256, 1.353256, 1)
 [node name="TextureButton" parent="." unique_id=2084210331 instance=ExtResource("2_falgw")]
 offset_right = 32.0
 offset_bottom = 32.0
+texture_normal = null
 
 [editable path="TextureButton"]
