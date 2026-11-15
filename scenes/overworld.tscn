@@ -9,7 +9,6 @@
 [ext_resource type="Texture2D" uid="uid://ge7hj6bv0ry0" path="res://assets/sprites/planets/jupiter.png" id="6_nesqq"]
 [ext_resource type="PackedScene" uid="uid://bsolmtou7uc7v" path="res://scenes/player_ship.tscn" id="7_fkyvp"]
 [ext_resource type="AudioStream" uid="uid://dtj6ffywrirt8" path="res://assets/audio/overworld_music.mp3" id="9_e184d"]
-[ext_resource type="PackedScene" uid="uid://cimkky8x4qais" path="res://scenes/top_bar.tscn" id="10_nesqq"]
 
 [node name="Overworld" type="Node2D" unique_id=1536926488]
 
@@ -63,8 +62,6 @@ position = Vector2(130, 182)
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=559260694]
 stream = ExtResource("9_e184d")
 autoplay = true
-
-[node name="TopBar" parent="." unique_id=661757577 instance=ExtResource("10_nesqq")]
 
 [editable path="Earth"]
 [editable path="Earth/TextureButton"]
