@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dm6piqt5y3485" path="res://Scripts/main_menu.gd" id="1_ekxnf"]
 [ext_resource type="Texture2D" uid="uid://c25m2h1q4tf20" path="res://assets/sprites/Psyche main menu.jpg" id="1_l6cm7"]
+[ext_resource type="PackedScene" uid="uid://c7q8jn2hh3up8" path="res://scenes/pause_menu.tscn" id="2_8ln24"]
 [ext_resource type="FontFile" uid="uid://k72vhmkoqk44" path="res://assets/fonts/GeistPixel.ttf" id="3_bqqt6"]
 [ext_resource type="AudioStream" uid="uid://datoeu6a5b65n" path="res://assets/audio/main_menu_music.mp3" id="4_wu84c"]
 
@@ -48,6 +49,8 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_ekxnf")
+
+[node name="PauseMenu" parent="." unique_id=1304063762 instance=ExtResource("2_8ln24")]
 
 [node name="Panel" type="Panel" parent="." unique_id=1798548977]
 layout_mode = 1
