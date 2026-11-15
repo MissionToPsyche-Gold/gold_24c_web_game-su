@@ -1,8 +1,6 @@
-
-[gd_scene format=3 uid="uid://c7q8jn2hh3up8"]
+[gd_scene format=3 uid="uid://ds2nx5p3cjw7d"]
 
 [ext_resource type="Script" uid="uid://0vc5gy1bo6s2" path="res://Scripts/pause_menu.gd" id="1_n87rw"]
-[ext_resource type="Texture2D" uid="uid://k7kyrcva6o3a" path="res://assets/sprites/ui/pause_button.png" id="2_kukqi"]
 [ext_resource type="Texture2D" uid="uid://dt01rsepbenhr" path="res://assets/sprites/ui/panel.png" id="3_5d2l8"]
 [ext_resource type="FontFile" uid="uid://k72vhmkoqk44" path="res://assets/fonts/GeistPixel.ttf" id="4_5d2l8"]
 
@@ -15,30 +13,9 @@ texture_margin_bottom = 16.0
 axis_stretch_horizontal = 1
 axis_stretch_vertical = 1
 
-[node name="PauseMenu" type="CanvasLayer" unique_id=1304063762]
+[node name="PauseMenu" type="CanvasLayer" unique_id=1304063762 groups=["pause_menu"]]
 process_mode = 3
 script = ExtResource("1_n87rw")
-
-[node name="MarginContainer" type="MarginContainer" parent="." unique_id=713147870]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-theme_override_constants/margin_left = 16
-theme_override_constants/margin_top = 16
-theme_override_constants/margin_right = 16
-theme_override_constants/margin_bottom = 16
-
-[node name="PauseButton" type="TextureButton" parent="MarginContainer" unique_id=52580223]
-unique_name_in_owner = true
-layout_mode = 2
-size_flags_horizontal = 8
-size_flags_vertical = 0
-texture_normal = ExtResource("2_kukqi")
-texture_pressed = ExtResource("2_kukqi")
-texture_hover = ExtResource("2_kukqi")
 
 [node name="Popup" type="Control" parent="." unique_id=145296450]
 layout_mode = 3

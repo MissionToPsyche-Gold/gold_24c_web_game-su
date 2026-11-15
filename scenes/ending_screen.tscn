@@ -4,7 +4,6 @@
 [ext_resource type="Texture2D" uid="uid://c25m2h1q4tf20" path="res://assets/sprites/Psyche main menu.jpg" id="2_t4ahs"]
 [ext_resource type="FontFile" uid="uid://k72vhmkoqk44" path="res://assets/fonts/GeistPixel.ttf" id="3_0joeg"]
 [ext_resource type="AudioStream" uid="uid://dejig3ri1jumj" path="res://assets/audio/ending_music.mp3" id="4_jkwpc"]
-[ext_resource type="PackedScene" uid="uid://cimkky8x4qais" path="res://scenes/top_bar.tscn" id="5_0joeg"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_waljl"]
 font = ExtResource("3_0joeg")
@@ -55,7 +54,5 @@ text = "Return to Main Menu"
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1637273737]
 stream = ExtResource("4_jkwpc")
 autoplay = true
-
-[node name="TopBar" parent="." unique_id=661757577 instance=ExtResource("5_0joeg")]
 
 [connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_button_pressed"]

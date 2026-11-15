@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://cb66ux8nmsbc4"]
 
 [ext_resource type="Texture2D" uid="uid://21hr33tghkrv" path="res://assets/sprites/overworld_background.png" id="1_m1b5j"]
-[ext_resource type="PackedScene" uid="uid://c7q8jn2hh3up8" path="res://scenes/pause_menu.tscn" id="1_nesqq"]
 [ext_resource type="PackedScene" uid="uid://dqun2ro5i4fx3" path="res://scenes/overworld_location.tscn" id="2_eab5i"]
 [ext_resource type="Texture2D" uid="uid://dl3uj2bvky26e" path="res://assets/sprites/planets/moon_lunar.png" id="3_fkyvp"]
 [ext_resource type="Texture2D" uid="uid://bncpkoxpvi048" path="res://assets/sprites/planets/earth_lush.png" id="3_qjxaj"]
@@ -10,11 +9,8 @@
 [ext_resource type="Texture2D" uid="uid://ge7hj6bv0ry0" path="res://assets/sprites/planets/jupiter.png" id="6_nesqq"]
 [ext_resource type="PackedScene" uid="uid://bsolmtou7uc7v" path="res://scenes/player_ship.tscn" id="7_fkyvp"]
 [ext_resource type="AudioStream" uid="uid://dtj6ffywrirt8" path="res://assets/audio/overworld_music.mp3" id="9_e184d"]
-[ext_resource type="PackedScene" uid="uid://cimkky8x4qais" path="res://scenes/top_bar.tscn" id="10_nesqq"]
 
 [node name="Overworld" type="Node2D" unique_id=1536926488]
-
-[node name="PauseMenu" parent="." unique_id=1304063762 instance=ExtResource("1_nesqq")]
 
 [node name="OverworldBackground" type="Sprite2D" parent="." unique_id=428639935]
 modulate = Color(0.23345333, 0.23345333, 0.23345333, 1)
@@ -25,7 +21,7 @@ centered = false
 [node name="Earth" parent="." unique_id=920410146 instance=ExtResource("2_eab5i")]
 position = Vector2(66, 206)
 
-[node name="TextureButton" parent="Earth" index="0" unique_id=2084210331]
+[node name="TextureButton" parent="Earth" index="1" unique_id=2084210331]
 texture_normal = ExtResource("3_qjxaj")
 scene_name = "earth_orbit_mission"
 
@@ -33,7 +29,7 @@ scene_name = "earth_orbit_mission"
 position = Vector2(174, 186)
 scale = Vector2(0.2, 0.2)
 
-[node name="TextureButton" parent="Moon_Earth" index="0" unique_id=2084210331]
+[node name="TextureButton" parent="Moon_Earth" index="1" unique_id=2084210331]
 texture_normal = ExtResource("3_fkyvp")
 scene_name = "moon_landing_mission"
 
@@ -41,7 +37,7 @@ scene_name = "moon_landing_mission"
 position = Vector2(300, 192)
 scale = Vector2(0.5, 0.5)
 
-[node name="TextureButton" parent="Mars" index="0" unique_id=2084210331]
+[node name="TextureButton" parent="Mars" index="1" unique_id=2084210331]
 texture_normal = ExtResource("4_qjxaj")
 scene_name = "mars_mission"
 
@@ -49,14 +45,14 @@ scene_name = "mars_mission"
 position = Vector2(415, 61)
 scale = Vector2(0.2, 0.2)
 
-[node name="TextureButton" parent="Psyche" index="0" unique_id=2084210331]
+[node name="TextureButton" parent="Psyche" index="1" unique_id=2084210331]
 texture_normal = ExtResource("5_e184d")
 scene_name = "ending_screen"
 
 [node name="Jupiter" parent="." unique_id=1549939700 instance=ExtResource("2_eab5i")]
 position = Vector2(496, 198.00002)
 
-[node name="TextureButton" parent="Jupiter" index="0" unique_id=2084210331]
+[node name="TextureButton" parent="Jupiter" index="1" unique_id=2084210331]
 texture_normal = ExtResource("6_nesqq")
 scene_name = "jupiter_mission"
 
@@ -66,8 +62,6 @@ position = Vector2(130, 182)
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=559260694]
 stream = ExtResource("9_e184d")
 autoplay = true
-
-[node name="TopBar" parent="." unique_id=661757577 instance=ExtResource("10_nesqq")]
 
 [editable path="Earth"]
 [editable path="Earth/TextureButton"]
