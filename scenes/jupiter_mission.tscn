@@ -25,5 +25,5 @@ offset_top = 253.0
 offset_right = 457.0
 offset_bottom = 353.0
 horizontal_alignment = 1
-text_options = Array[String](["Jupiter, contrary to it's gaseous nature, has a solid core!", "Jupiter has a ludicrous 115 moons!", "Roughly 1300 Earths can fit inside Jupiter!", "Jupiter is about fives times farther from the sun than we are!", "Jupiter has 10-hour days!", "Jupiter takes 12 Earth years to orbit the sun!"])
+text_options = Array[String](["Jupiter, contrary to it's gaseous nature, has a solid core!", "Jupiter has a ludicrous 115 moons!", "Roughly 1300 Earths can fit inside Jupiter!", "Jupiter is about fives times farther from the sun than we are!", "Jupiter has 10-hour days!", "Jupiter takes 12 Earth years to orbit the sun!", "Although faint, Jupiter has rings just like Saturn!", "Jupiter has all the ingredients to make a star, but isn't quite big enough", "The big red spot on Jupiter is a storm twice as wide as Earth and has been there for at least 300 years!"])
 is_random = true
