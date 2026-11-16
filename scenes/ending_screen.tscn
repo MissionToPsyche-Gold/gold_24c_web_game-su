@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://c25m2h1q4tf20" path="res://assets/sprites/Psyche main menu.jpg" id="2_t4ahs"]
 [ext_resource type="FontFile" uid="uid://k72vhmkoqk44" path="res://assets/fonts/GeistPixel.ttf" id="3_0joeg"]
 [ext_resource type="PackedScene" uid="uid://cx60ifqdamcyx" path="res://scenes/dialog_box.tscn" id="4_jkwpc"]
+[ext_resource type="AudioStream" uid="uid://dejig3ri1jumj" path="res://assets/audio/ending_music.mp3" id="4_jkwpc"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_waljl"]
 font = ExtResource("3_0joeg")
@@ -57,5 +58,8 @@ offset_left = 11.0
 offset_top = 7.0
 offset_right = 51.0
 offset_bottom = 47.0
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1637273737]
+stream = ExtResource("4_jkwpc")
+autoplay = true
 
 [connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_button_pressed"]

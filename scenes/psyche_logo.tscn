@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://d3ajmjs5t6n7f"]
+
+[ext_resource type="Texture2D" uid="uid://cmk425t1eus7p" path="res://assets/sprites/ui/psyche_insignia.png" id="1_2xych"]
+
+[node name="PsycheLogo" type="TextureRect" unique_id=1324330626]
+texture_filter = 2
+custom_minimum_size = Vector2(32, 32)
+custom_maximum_size = Vector2(32, 32)
+offset_right = 64.0
+offset_bottom = 64.0
+texture = ExtResource("1_2xych")
+expand_mode = 1
+stretch_mode = 5

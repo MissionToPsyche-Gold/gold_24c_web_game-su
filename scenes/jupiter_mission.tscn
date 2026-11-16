@@ -1,8 +1,15 @@
 [gd_scene format=3 uid="uid://b7ylkilexwuel"]
 
 [ext_resource type="PackedScene" uid="uid://cuvw7xyxo3qun" path="res://scenes/return_button.tscn" id="1_0k8yf"]
+[ext_resource type="PackedScene" uid="uid://dqq3cofwertlu" path="res://scenes/text_box.tscn" id="2_hymlk"]
 
 [node name="Node2D" type="Node2D" unique_id=1125904588]
+
+[node name="Button" parent="." unique_id=1651289191 instance=ExtResource("1_0k8yf")]
+offset_left = 11.0
+offset_top = 321.0
+offset_right = 73.0
+offset_bottom = 352.0
 
 [node name="Label" type="Label" parent="." unique_id=69246780]
 offset_left = 252.0
@@ -12,24 +19,11 @@ offset_bottom = 220.0
 text = "JUPITER MISSION
 "
 
-[node name="Button" parent="." unique_id=1651289191 instance=ExtResource("1_0k8yf")]
-offset_left = 11.0
-offset_top = 321.0
-offset_right = 73.0
-offset_bottom = 352.0
-
-[node name="Fact" type="Label" parent="." unique_id=966698170]
-anchors_preset = 7
-anchor_left = 0.5
-anchor_top = 1.0
-anchor_right = 0.5
-anchor_bottom = 1.0
-offset_left = 172.0
-offset_top = 263.0
-offset_right = 473.0
-offset_bottom = 332.0
-grow_horizontal = 2
-grow_vertical = 0
-text = "Jupiter, contrary to it's gaseous 
-nature, has a solid core!"
+[node name="TextBox" parent="." unique_id=1194535572 instance=ExtResource("2_hymlk")]
+offset_left = 185.0
+offset_top = 253.0
+offset_right = 457.0
+offset_bottom = 353.0
 horizontal_alignment = 1
+text_options = Array[String](["Jupiter, contrary to it's gaseous nature, has a solid core!", "Jupiter has a ludicrous 115 moons!", "Roughly 1300 Earths can fit inside Jupiter!", "Jupiter is about fives times farther from the sun than we are!", "Jupiter has 10-hour days!", "Jupiter takes 12 Earth years to orbit the sun!", "Although faint, Jupiter has rings just like Saturn!", "Jupiter has all the ingredients to make a star, but isn't quite big enough", "The big red spot on Jupiter is a storm twice as wide as Earth and has been there for at least 300 years!"])
+is_random = true
