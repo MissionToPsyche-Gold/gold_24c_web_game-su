@@ -18,6 +18,7 @@ config/icon="res://icon.svg"
 [autoload]
 
 TopBar="*uid://cimkky8x4qais"
+PauseMenu="*uid://ds2nx5p3cjw7d"
 
 [display]
 
