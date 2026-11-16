@@ -1,8 +1,9 @@
 [gd_scene format=3 uid="uid://bg0mqixdru5xb"]
 
-[ext_resource type="Script" uid="uid://bxntwiyhbsjlx" path="res://Scripts/ending_screen.gd" id="1_t4ahs"]
+[ext_resource type="Script" uid="uid://bxntwiyhbsjlx" path="res://scripts/ending_screen.gd" id="1_t4ahs"]
 [ext_resource type="Texture2D" uid="uid://c25m2h1q4tf20" path="res://assets/sprites/Psyche main menu.jpg" id="2_t4ahs"]
 [ext_resource type="FontFile" uid="uid://k72vhmkoqk44" path="res://assets/fonts/GeistPixel.ttf" id="3_0joeg"]
+[ext_resource type="PackedScene" uid="uid://cx60ifqdamcyx" path="res://scenes/dialog_box.tscn" id="4_jkwpc"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_waljl"]
 font = ExtResource("3_0joeg")
@@ -49,5 +50,12 @@ vertical_alignment = 1
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3_0joeg")
 text = "Return to Main Menu"
+
+[node name="DialogBox" parent="." unique_id=1546748253 instance=ExtResource("4_jkwpc")]
+layout_mode = 0
+offset_left = 11.0
+offset_top = 7.0
+offset_right = 51.0
+offset_bottom = 47.0
 
 [connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_button_pressed"]

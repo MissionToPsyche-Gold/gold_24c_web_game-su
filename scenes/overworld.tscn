@@ -46,6 +46,7 @@ scale = Vector2(0.2, 0.2)
 
 [node name="TextureButton" parent="Psyche" index="0" unique_id=2084210331]
 texture_normal = ExtResource("5_e184d")
+scene_name = "ending_screen"
 
 [node name="Jupiter" parent="." unique_id=1549939700 instance=ExtResource("2_eab5i")]
 position = Vector2(496, 198.00002)

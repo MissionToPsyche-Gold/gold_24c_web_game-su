@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bsaxdli7dx7sr"]
 
-[ext_resource type="Script" uid="uid://dm6piqt5y3485" path="res://Scripts/main_menu.gd" id="1_ekxnf"]
+[ext_resource type="Script" uid="uid://dm6piqt5y3485" path="res://scripts/main_menu.gd" id="1_ekxnf"]
 [ext_resource type="Texture2D" uid="uid://c25m2h1q4tf20" path="res://assets/sprites/Psyche main menu.jpg" id="1_l6cm7"]
 [ext_resource type="FontFile" uid="uid://k72vhmkoqk44" path="res://assets/fonts/GeistPixel.ttf" id="3_bqqt6"]
 
