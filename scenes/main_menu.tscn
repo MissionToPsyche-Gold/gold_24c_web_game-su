@@ -69,9 +69,9 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -190.0
-offset_top = -89.0
+offset_top = -88.0
 offset_right = 190.0
-offset_bottom = 119.0
+offset_bottom = 120.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 12
@@ -88,7 +88,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_l6cm7")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_bqqt6")
 text = "Start"
 
-[node name="Button2" type="Button" parent="VBoxContainer" unique_id=1097953422]
+[node name="Start" type="Button" parent="VBoxContainer" unique_id=1097953422]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_colors/font_color = Color(14.596, 17.554, 15.019, 1)
@@ -114,7 +114,7 @@ theme_override_styles/focus = SubResource("StyleBoxEmpty_bqqt6")
 text = "Extras
 "
 
-[node name="Button4" type="Button" parent="VBoxContainer" unique_id=729503357]
+[node name="Exit" type="Button" parent="VBoxContainer" unique_id=729503357]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_colors/font_color = Color(14.596, 17.554, 15.019, 1)
@@ -148,6 +148,6 @@ stream = ExtResource("4_wu84c")
 autoplay = true
 
 [connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_start_pressed"]
-[connection signal="pressed" from="VBoxContainer/Button2" to="." method="_on_options_pressed"]
+[connection signal="pressed" from="VBoxContainer/Start" to="." method="_on_options_pressed"]
 [connection signal="pressed" from="VBoxContainer/Credits" to="." method="_on_credits_pressed"]
-[connection signal="pressed" from="VBoxContainer/Button4" to="." method="_on_exit_pressed"]
+[connection signal="pressed" from="VBoxContainer/Exit" to="." method="_on_exit_pressed"]

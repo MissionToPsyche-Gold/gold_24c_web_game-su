@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://c25m2h1q4tf20" path="res://assets/sprites/Psyche main menu.jpg" id="1_878a5"]
 [ext_resource type="PackedScene" uid="uid://cuvw7xyxo3qun" path="res://scenes/return_button.tscn" id="2_ajpjx"]
+[ext_resource type="FontFile" uid="uid://k72vhmkoqk44" path="res://assets/fonts/GeistPixel.ttf" id="3_font"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hn11d"]
 texture = ExtResource("1_878a5")
@@ -50,6 +51,8 @@ theme_override_constants/separation = 12
 [node name="AboutText" type="Label" parent="VBoxContainer" unique_id=93756903]
 custom_minimum_size = Vector2(400, 0)
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 32
 text = "Hop aboard a time-traveling rocket ship! Blast off through history and across the solar system, visiting real moments in space exploration on your way to Psyche, a metal-rich asteroid that may be the exposed core of an early planet. Explore each stop, play minigames, and uncover real space facts as you race toward NASA’s newest mission."
 autowrap_mode = 3
 

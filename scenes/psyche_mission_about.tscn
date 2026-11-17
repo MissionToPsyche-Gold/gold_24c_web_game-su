@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://c25m2h1q4tf20" path="res://assets/sprites/Psyche main menu.jpg" id="1_481uv"]
 [ext_resource type="PackedScene" uid="uid://cuvw7xyxo3qun" path="res://scenes/return_button.tscn" id="2_fktcd"]
+[ext_resource type="FontFile" uid="uid://k72vhmkoqk44" path="res://assets/fonts/GeistPixel.ttf" id="3_font"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gr2nu"]
 texture = ExtResource("1_481uv")
@@ -49,8 +50,10 @@ theme_override_constants/separation = 12
 
 [node name="NasaLinkButton" type="LinkButton" parent="VBoxContainer" unique_id=1429153353]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 32
 text = "Want to see the real asteroid?"
-uri = "URI: https://science.nasa.gov/mission/psyche/"
+uri = "https://science.nasa.gov/mission/psyche/"
 
 [node name="ReturnButton" parent="VBoxContainer" unique_id=1651289191 instance=ExtResource("2_fktcd")]
 layout_mode = 2
