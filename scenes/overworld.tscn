@@ -21,7 +21,7 @@ centered = false
 [node name="Earth" parent="." unique_id=920410146 instance=ExtResource("2_eab5i")]
 position = Vector2(66, 206)
 
-[node name="TextureButton" parent="Earth" index="1" unique_id=2084210331]
+[node name="TextureButton" parent="Earth" index="0" unique_id=2084210331]
 texture_normal = ExtResource("3_qjxaj")
 scene_name = "earth_orbit_mission"
 
@@ -29,7 +29,7 @@ scene_name = "earth_orbit_mission"
 position = Vector2(174, 186)
 scale = Vector2(0.2, 0.2)
 
-[node name="TextureButton" parent="Moon_Earth" index="1" unique_id=2084210331]
+[node name="TextureButton" parent="Moon_Earth" index="0" unique_id=2084210331]
 texture_normal = ExtResource("3_fkyvp")
 scene_name = "moon_landing_mission"
 
@@ -37,7 +37,7 @@ scene_name = "moon_landing_mission"
 position = Vector2(300, 192)
 scale = Vector2(0.5, 0.5)
 
-[node name="TextureButton" parent="Mars" index="1" unique_id=2084210331]
+[node name="TextureButton" parent="Mars" index="0" unique_id=2084210331]
 texture_normal = ExtResource("4_qjxaj")
 scene_name = "mars_mission"
 
@@ -45,14 +45,14 @@ scene_name = "mars_mission"
 position = Vector2(415, 61)
 scale = Vector2(0.2, 0.2)
 
-[node name="TextureButton" parent="Psyche" index="1" unique_id=2084210331]
+[node name="TextureButton" parent="Psyche" index="0" unique_id=2084210331]
 texture_normal = ExtResource("5_e184d")
 scene_name = "ending_screen"
 
 [node name="Jupiter" parent="." unique_id=1549939700 instance=ExtResource("2_eab5i")]
 position = Vector2(496, 198.00002)
 
-[node name="TextureButton" parent="Jupiter" index="1" unique_id=2084210331]
+[node name="TextureButton" parent="Jupiter" index="0" unique_id=2084210331]
 texture_normal = ExtResource("6_nesqq")
 scene_name = "jupiter_mission"
 
