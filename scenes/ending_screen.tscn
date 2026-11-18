@@ -64,15 +64,9 @@ layout_mode = 2
 theme_override_fonts/font = ExtResource("3_0joeg")
 text = "Return to Main Menu"
 
-[node name="TextBox" parent="VBoxContainer" unique_id=1194535572 instance=ExtResource("4_0joeg")]
-layout_mode = 2
-horizontal_alignment = 1
-text_options = Array[String](["Psyche is thought to be a rogue planetary core!", "Psyche, unlike normal asteroids, is made out of primarily metals, like Iron and Nickel", "Psyche may very well have it's own magnetic field, suggesting it is a rogue planetary core!", "Psyche is roughly 2.5x-3.3x the distance from the sun than Earth is to the sun!"])
-is_random = true
-
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1637273737]
 stream = ExtResource("4_jkwpc")
 autoplay = true
 
-[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/NextFactButton" to="VBoxContainer/TextBox" method="_on_next_fact_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_button_pressed"]
