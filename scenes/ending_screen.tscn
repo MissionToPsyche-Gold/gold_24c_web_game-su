@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bxntwiyhbsjlx" path="res://Scripts/ending_screen.gd" id="1_t4ahs"]
 [ext_resource type="Texture2D" uid="uid://c25m2h1q4tf20" path="res://assets/sprites/Psyche main menu.jpg" id="2_t4ahs"]
 [ext_resource type="FontFile" uid="uid://k72vhmkoqk44" path="res://assets/fonts/GeistPixel.ttf" id="3_0joeg"]
+[ext_resource type="PackedScene" uid="uid://dqq3cofwertlu" path="res://scenes/text_box.tscn" id="4_0joeg"]
 [ext_resource type="AudioStream" uid="uid://dejig3ri1jumj" path="res://assets/audio/ending_music.mp3" id="4_jkwpc"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_waljl"]
@@ -50,6 +51,12 @@ vertical_alignment = 1
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3_0joeg")
 text = "Return to Main Menu"
+
+[node name="TextBox" parent="VBoxContainer" unique_id=1194535572 instance=ExtResource("4_0joeg")]
+layout_mode = 2
+horizontal_alignment = 1
+text_options = Array[String](["Psyche is an asteroid in the main asteroid belt between Mars and Jupiter!", "Psyche was discovered in 1852 by Italian astronomer Annibale de Gasparis.", "Psyche was the 16th asteroid ever discovered, so it's sometimes called 16 Psyche!", "Psyche is named after the Greek goddess of the soul, often shown with butterfly wings.\",    \"Psyche is shaped like a lumpy potato, about 173 miles (280 km) across at its widest.", "Scientists think Psyche is a mix of rock and metal, with metal making up 30% to 60% of it!", "With its solar panels open, the Psyche spacecraft is about the size of a tennis court!", "Psyche's thrusters push out xenon gas that leaves a glowing blue trail!", "The Psyche spacecraft launched on a SpaceX Falcon Heavy rocket from Florida.", "The spacecraft will travel about 2.2 billion miles to reach Psyche", "The trip to Psyche takes about 6 years.", "In 2026, the spacecraft flew past Mars and used its gravity like a slingshot to speed up!", "The spacecraft should arrive at Psyche in 2029 and study it for about two years."])
+is_random = true
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1637273737]
 stream = ExtResource("4_jkwpc")
