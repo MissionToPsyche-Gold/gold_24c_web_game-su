@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bxntwiyhbsjlx" path="res://Scripts/ending_screen.gd" id="1_t4ahs"]
 [ext_resource type="Texture2D" uid="uid://c25m2h1q4tf20" path="res://assets/sprites/Psyche main menu.jpg" id="2_t4ahs"]
 [ext_resource type="FontFile" uid="uid://k72vhmkoqk44" path="res://assets/fonts/GeistPixel.ttf" id="3_0joeg"]
+[ext_resource type="PackedScene" uid="uid://dqq3cofwertlu" path="res://scenes/text_box.tscn" id="4_0joeg"]
 [ext_resource type="AudioStream" uid="uid://dejig3ri1jumj" path="res://assets/audio/ending_music.mp3" id="4_jkwpc"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_waljl"]
@@ -50,6 +51,12 @@ vertical_alignment = 1
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3_0joeg")
 text = "Return to Main Menu"
+
+[node name="TextBox" parent="VBoxContainer" unique_id=1194535572 instance=ExtResource("4_0joeg")]
+layout_mode = 2
+horizontal_alignment = 1
+text_options = Array[String](["Psyche is thought to be a rogue planetary core!", "Psyche, unlike normal asteroids, is made out of primarily metals, like Iron and Nickel", "Psyche may very well have it's own magnetic field, suggesting it is a rogue planetary core!", "Psyche is roughly 2.5x-3.3x the distance from the sun than Earth is to the sun!"])
+is_random = true
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1637273737]
 stream = ExtResource("4_jkwpc")
