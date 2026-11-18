@@ -1,0 +1,152 @@
+[gd_scene format=3 uid="uid://csarfdqtsqdlb"]
+
+[ext_resource type="Script" uid="uid://bcaxxet5dv0n" path="res://extras.gd" id="1_xs1if"]
+[ext_resource type="Texture2D" uid="uid://c25m2h1q4tf20" path="res://assets/sprites/Psyche main menu.jpg" id="2_iqkc7"]
+[ext_resource type="FontFile" uid="uid://k72vhmkoqk44" path="res://assets/fonts/GeistPixel.ttf" id="3_chi0u"]
+[ext_resource type="AudioStream" uid="uid://datoeu6a5b65n" path="res://assets/audio/main_menu_music.mp3" id="4_w345g"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ktqes"]
+texture = ExtResource("2_iqkc7")
+expand_margin_left = 1488.0
+expand_margin_top = 579.0
+expand_margin_right = 558.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+region_rect = Rect2(-0.79992676, 58.50003, 1080, 939.6001)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ktqes"]
+bg_color = Color(0, 0, 0, 0.5019608)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_size = 3
+shadow_offset = Vector2(0, 5.23)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ekxnf"]
+bg_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_size = 3
+shadow_offset = Vector2(0, 5.23)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l6cm7"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bqqt6"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_7ih5t"]
+font = ExtResource("3_chi0u")
+font_size = 32
+
+[node name="ExtrasMenu" type="Control" unique_id=26408259]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xs1if")
+
+[node name="Panel" type="Panel" parent="." unique_id=1798548977]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(100, 150)
+offset_transform_scale = Vector2(0.5, 0.5)
+theme_override_styles/panel = SubResource("StyleBoxTexture_ktqes")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=520209911]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -190.0
+offset_top = -89.0
+offset_right = 190.0
+offset_bottom = 119.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 12
+
+[node name="AboutButton" type="Button" parent="VBoxContainer" unique_id=2035103346]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(14.596, 17.554, 15.019, 1)
+theme_override_fonts/font = ExtResource("3_chi0u")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_ktqes")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ekxnf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_l6cm7")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_bqqt6")
+text = "About the Game"
+
+[node name="CreditsButton" type="Button" parent="VBoxContainer" unique_id=1097953422]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(14.596, 17.554, 15.019, 1)
+theme_override_fonts/font = ExtResource("3_chi0u")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_ktqes")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ekxnf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_l6cm7")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_bqqt6")
+text = "Credits"
+
+[node name="PsycheMissionButton" type="Button" parent="VBoxContainer" unique_id=1061643691]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(14.596, 17.554, 15.019, 1)
+theme_override_fonts/font = ExtResource("3_chi0u")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_ktqes")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ekxnf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_l6cm7")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_bqqt6")
+text = "Psyche Mission
+"
+
+[node name="BackButton" type="Button" parent="VBoxContainer" unique_id=729503357]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(14.596, 17.554, 15.019, 1)
+theme_override_fonts/font = ExtResource("3_chi0u")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_ktqes")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ekxnf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_l6cm7")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_bqqt6")
+text = "Back
+"
+
+[node name="Label" type="Label" parent="." unique_id=1795334865]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -94.5
+offset_top = 50.0
+offset_right = 94.5
+offset_bottom = 93.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(12.555405, 11.631214, 11.691538, 1)
+theme_override_font_sizes/font_size = 32
+text = "NASA Psyche Web Game"
+label_settings = SubResource("LabelSettings_7ih5t")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=924458876]
+stream = ExtResource("4_w345g")
+autoplay = true
+
+[connection signal="pressed" from="VBoxContainer/AboutButton" to="." method="_on_about_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/CreditsButton" to="." method="_on_credits_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/PsycheMissionButton" to="." method="_on_psyche_mission_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/BackButton" to="." method="_on_back_button_pressed"]
