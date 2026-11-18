@@ -1,10 +1,13 @@
 [gd_scene format=3 uid="uid://cuvw7xyxo3qun"]
 
 [ext_resource type="Script" uid="uid://d2xff5tkbgysn" path="res://Scripts/return_button.gd" id="1_24x3x"]
+[ext_resource type="FontFile" uid="uid://k72vhmkoqk44" path="res://assets/fonts/GeistPixel.ttf" id="2_font"]
 
 [node name="Button" type="Button" unique_id=1651289191]
 offset_right = 8.0
 offset_bottom = 8.0
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 32
 text = "Return"
 script = ExtResource("1_24x3x")
 scene_name = "overworld"
