@@ -19,7 +19,9 @@ func _on_options_pressed() -> void:
 	print("options")
 
 func _on_credits_pressed() -> void:
-	get_tree().change_scene_to_file("res://scenes/extras.tscn")
+	# Or pass a custom duration (e.g., a slower 1.2-second fade)
+	FadeTransition.change_scene("res://scenes/main_menu.tscn")
+	# get_tree().change_scene_to_file("res://scenes/extras.tscn")
 
 #Closes game
 func _on_exit_pressed() -> void:
