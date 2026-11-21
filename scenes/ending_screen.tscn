@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://bg0mqixdru5xb"]
 
-[ext_resource type="Script" uid="uid://bxntwiyhbsjlx" path="res://scripts/ending_screen.gd" id="1_t4ahs"]
+[ext_resource type="Script" uid="uid://bxntwiyhbsjlx" path="res://Scripts/ending_screen.gd" id="1_t4ahs"]
 [ext_resource type="Texture2D" uid="uid://c25m2h1q4tf20" path="res://assets/sprites/Psyche main menu.jpg" id="2_t4ahs"]
 [ext_resource type="FontFile" uid="uid://k72vhmkoqk44" path="res://assets/fonts/GeistPixel.ttf" id="3_0joeg"]
-[ext_resource type="PackedScene" uid="uid://cx60ifqdamcyx" path="res://scenes/dialog_box.tscn" id="4_jkwpc"]
 [ext_resource type="PackedScene" uid="uid://dqq3cofwertlu" path="res://scenes/text_box.tscn" id="4_0joeg"]
 [ext_resource type="AudioStream" uid="uid://dejig3ri1jumj" path="res://assets/audio/ending_music.mp3" id="4_jkwpc"]
+[ext_resource type="PackedScene" uid="uid://cx60ifqdamcyx" path="res://scenes/dialog_box.tscn" id="5_4313b"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_waljl"]
 font = ExtResource("3_0joeg")
@@ -65,12 +65,9 @@ layout_mode = 2
 theme_override_fonts/font = ExtResource("3_0joeg")
 text = "Return to Main Menu"
 
-[node name="DialogBox" parent="." unique_id=1546748253 instance=ExtResource("4_jkwpc")]
+[node name="DialogBox" parent="." unique_id=1546748253 instance=ExtResource("5_4313b")]
 layout_mode = 0
-offset_left = 11.0
-offset_top = 7.0
-offset_right = 51.0
-offset_bottom = 47.0
+
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1637273737]
 stream = ExtResource("4_jkwpc")
 autoplay = true
