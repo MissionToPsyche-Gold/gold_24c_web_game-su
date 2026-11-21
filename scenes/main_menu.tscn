@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bsaxdli7dx7sr"]
 
-[ext_resource type="Script" uid="uid://dm6piqt5y3485" path="res://scripts/main_menu.gd" id="1_ekxnf"]
+[ext_resource type="Script" uid="uid://dm6piqt5y3485" path="res://Scripts/main_menu.gd" id="1_ekxnf"]
 [ext_resource type="Texture2D" uid="uid://c25m2h1q4tf20" path="res://assets/sprites/Psyche main menu.jpg" id="1_l6cm7"]
 [ext_resource type="FontFile" uid="uid://k72vhmkoqk44" path="res://assets/fonts/GeistPixel.ttf" id="3_bqqt6"]
 [ext_resource type="AudioStream" uid="uid://datoeu6a5b65n" path="res://assets/audio/main_menu_music.mp3" id="4_wu84c"]
@@ -76,7 +76,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 12
 
-[node name="Button" type="Button" parent="VBoxContainer" unique_id=2035103346]
+[node name="Start" type="Button" parent="VBoxContainer" unique_id=2035103346]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_colors/font_color = Color(14.596, 17.554, 15.019, 1)
@@ -88,7 +88,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_l6cm7")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_bqqt6")
 text = "Start"
 
-[node name="Start" type="Button" parent="VBoxContainer" unique_id=1097953422]
+[node name="Options" type="Button" parent="VBoxContainer" unique_id=1097953422]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_colors/font_color = Color(14.596, 17.554, 15.019, 1)
@@ -147,7 +147,7 @@ label_settings = SubResource("LabelSettings_7ih5t")
 stream = ExtResource("4_wu84c")
 autoplay = true
 
-[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_start_pressed"]
-[connection signal="pressed" from="VBoxContainer/Start" to="." method="_on_options_pressed"]
+[connection signal="pressed" from="VBoxContainer/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="VBoxContainer/Options" to="." method="_on_options_pressed"]
 [connection signal="pressed" from="VBoxContainer/Credits" to="." method="_on_credits_pressed"]
 [connection signal="pressed" from="VBoxContainer/Exit" to="." method="_on_exit_pressed"]
