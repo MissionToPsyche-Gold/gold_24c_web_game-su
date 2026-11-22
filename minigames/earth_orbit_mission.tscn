@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://b4f2txa1tgtkf"]
+
+[ext_resource type="PackedScene" uid="uid://cuvw7xyxo3qun" path="res://ui/return_button.tscn" id="1_jo5kq"]
+[ext_resource type="PackedScene" uid="uid://dqq3cofwertlu" path="res://ui/text_box.tscn" id="2_et8ov"]
+
+[node name="Node2D" type="Node2D" unique_id=1407172664]
+
+[node name="Button" parent="." unique_id=1651289191 instance=ExtResource("1_jo5kq")]
+offset_left = 26.0
+offset_top = 315.0
+offset_right = 88.0
+offset_bottom = 346.0
+target_scene = "uid://cb66ux8nmsbc4"
+
+[node name="Label" type="Label" parent="." unique_id=76562206]
+offset_left = 260.0
+offset_top = 160.0
+offset_right = 363.0
+offset_bottom = 183.0
+text = "Earth Orbit Mission"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextBox" parent="." unique_id=1194535572 instance=ExtResource("2_et8ov")]
+offset_left = 167.0
+offset_top = 246.0
+offset_right = 501.0
+offset_bottom = 346.0
+horizontal_alignment = 1
+text_options = Array[String](["The Earth has thousands of satellites orbiting all at once, many being man-made and millions being smaller than a tennis ball", "The International Space Station orbits Earth roughly every 90 minutes!", "There are 4 primary types of orbit: Low, Medium, High and Sun-Synchronous", "Not all orbits are circles, some are elliptical!"])
+is_random = true
