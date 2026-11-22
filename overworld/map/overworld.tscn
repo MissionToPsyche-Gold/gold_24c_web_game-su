@@ -44,6 +44,7 @@ offset_right = 130.0
 offset_bottom = 128.0
 texture_normal = ExtResource("4_qjxaj")
 location_data = ExtResource("6_k8g2n")
+use_preview = true
 preview_scene_path = "uid://df6852x6kcwyl"
 scene_name = "minigames/mars_mission"
 
