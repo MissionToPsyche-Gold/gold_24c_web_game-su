@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://cimkky8x4qais"]
+
+[ext_resource type="Texture2D" uid="uid://cmk425t1eus7p" path="res://assets/sprites/ui/psyche_insignia.png" id="1_3yonj"]
+[ext_resource type="Texture2D" uid="uid://k7kyrcva6o3a" path="res://assets/sprites/ui/pause_button.png" id="2_syrjg"]
+[ext_resource type="Script" uid="uid://b2afvj15oujsp" path="res://ui/pause_button.gd" id="3_ch1ap"]
+
+[node name="TopBar" type="CanvasLayer" unique_id=661757577]
+process_mode = 3
+layer = 20
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=652376228]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 96.0
+grow_horizontal = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=631533690]
+process_mode = 3
+layout_mode = 2
+size_flags_vertical = 0
+mouse_filter = 2
+theme_override_constants/separation = 12
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/HBoxContainer" unique_id=381627801]
+custom_minimum_size = Vector2(32, 32)
+custom_maximum_size = Vector2(32, 32)
+layout_mode = 2
+texture = ExtResource("1_3yonj")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Spacer" type="Control" parent="MarginContainer/HBoxContainer" unique_id=1713722861]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+
+[node name="ExampleButton" type="Button" parent="MarginContainer/HBoxContainer" unique_id=1238909674]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="PauseButton" type="TextureButton" parent="MarginContainer/HBoxContainer" unique_id=1537044540]
+unique_name_in_owner = true
+process_mode = 3
+layout_mode = 2
+size_flags_vertical = 4
+texture_normal = ExtResource("2_syrjg")
+texture_pressed = ExtResource("2_syrjg")
+texture_hover = ExtResource("2_syrjg")
+script = ExtResource("3_ch1ap")

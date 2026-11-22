@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://ds2nx5p3cjw7d"]
+
+[ext_resource type="Script" uid="uid://0vc5gy1bo6s2" path="res://autoloads/pause_menu.gd" id="1_fob5h"]
+[ext_resource type="Texture2D" uid="uid://dt01rsepbenhr" path="res://assets/sprites/ui/panel.png" id="2_avurv"]
+[ext_resource type="FontFile" uid="uid://ce5qsxrie8blg" path="res://assets/fonts/monogram-extended.ttf" id="3_npydk"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_kukqi"]
+texture = ExtResource("2_avurv")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[node name="PauseMenu" type="CanvasLayer" unique_id=1304063762 groups=["pause_menu"]]
+process_mode = 3
+script = ExtResource("1_fob5h")
+
+[node name="Popup" type="Control" parent="." unique_id=145296450]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ColorRect" type="ColorRect" parent="Popup" unique_id=913260890]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 0.21960784, 1, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="Popup" unique_id=1518461803]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Panel" type="PanelContainer" parent="Popup/CenterContainer" unique_id=1857959281]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_kukqi")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Popup/CenterContainer/Panel" unique_id=1580943618]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Popup/CenterContainer/Panel/VBoxContainer" unique_id=1699465676]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_npydk")
+text = "game is paused!"
+horizontal_alignment = 1
+
+[node name="MainMenuButton" type="Button" parent="Popup/CenterContainer/Panel/VBoxContainer" unique_id=1232796585]
+layout_mode = 2
+theme_override_colors/font_pressed_color = Color(0.9372549, 0.34509805, 0.39215687, 1)
+theme_override_colors/font_hover_color = Color(0.9764706, 0.62352943, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.9607843, 0.49019608, 0.19215687, 1)
+theme_override_fonts/font = ExtResource("3_npydk")
+text = "main menu"
+flat = true
+
+[connection signal="pressed" from="Popup/CenterContainer/Panel/VBoxContainer/MainMenuButton" to="." method="_on_main_menu_button_pressed"]
