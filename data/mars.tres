@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="LocationData" format=3 uid="uid://bntvemdgwq7x2"]
+
+[ext_resource type="Texture2D" uid="uid://cv2rrf0wjeoog" path="res://assets/sprites/backgrounds/space_background_placeholder.png" id="1_g7rh6"]
+[ext_resource type="Texture2D" uid="uid://8ja70oy7w4vv" path="res://assets/sprites/locations/mars.png" id="2_o1eo8"]
+[ext_resource type="Script" uid="uid://dpljxolvipexi" path="res://data/location_data.gd" id="3_tgh8b"]
+
+[resource]
+script = ExtResource("3_tgh8b")
+location_id = "mars"
+display_name = "Mars Mission"
+description = "Play a minigame!!"
+planet_texture = ExtResource("2_o1eo8")
+background_texture = ExtResource("1_g7rh6")
+minigame_scene_path = "uid://bgtiaa66jiqfc"
+metadata/_custom_type_script = "uid://dpljxolvipexi"

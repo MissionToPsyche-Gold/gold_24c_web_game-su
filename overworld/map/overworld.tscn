@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://bncpkoxpvi048" path="res://assets/sprites/locations/earth_lush.png" id="3_qjxaj"]
 [ext_resource type="Texture2D" uid="uid://8ja70oy7w4vv" path="res://assets/sprites/locations/mars.png" id="4_qjxaj"]
 [ext_resource type="Texture2D" uid="uid://e1bss37ha1hp" path="res://assets/sprites/locations/psyche.png" id="5_e184d"]
+[ext_resource type="Resource" uid="uid://bntvemdgwq7x2" path="res://data/mars.tres" id="6_k8g2n"]
 [ext_resource type="Texture2D" uid="uid://ge7hj6bv0ry0" path="res://assets/sprites/locations/jupiter.png" id="6_nesqq"]
 [ext_resource type="PackedScene" uid="uid://bsolmtou7uc7v" path="res://overworld/map/player_ship.tscn" id="7_fkyvp"]
 [ext_resource type="AudioStream" uid="uid://dtj6ffywrirt8" path="res://assets/audio/music/overworld_music.mp3" id="9_e184d"]
@@ -38,7 +39,12 @@ position = Vector2(300, 192)
 scale = Vector2(0.5, 0.5)
 
 [node name="TextureButton" parent="Mars" index="0" unique_id=2084210331]
+offset_left = 2.0
+offset_right = 130.0
+offset_bottom = 128.0
 texture_normal = ExtResource("4_qjxaj")
+location_data = ExtResource("6_k8g2n")
+preview_scene_path = "uid://df6852x6kcwyl"
 scene_name = "minigames/mars_mission"
 
 [node name="Psyche" parent="." unique_id=1777308517 instance=ExtResource("2_eab5i")]

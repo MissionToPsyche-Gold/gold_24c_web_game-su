@@ -1,9 +1,21 @@
 [gd_scene format=3 uid="uid://cs1tcsjdeivvd"]
 
+[ext_resource type="Texture2D" uid="uid://bkw42yhlb576d" path="res://assets/sprites/backgrounds/moon_placeholder.jpg" id="1_rg2f2"]
 [ext_resource type="PackedScene" uid="uid://cuvw7xyxo3qun" path="res://ui/return_button.tscn" id="1_xdnt5"]
 [ext_resource type="PackedScene" uid="uid://dqq3cofwertlu" path="res://ui/text_box.tscn" id="2_rg2f2"]
 
 [node name="Node2D" type="Node2D" unique_id=1407172664]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=32960635]
+custom_minimum_size = Vector2(640, 360)
+offset_left = -60.0
+offset_top = -38.0
+offset_right = 580.0
+offset_bottom = 322.0
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("1_rg2f2")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="Button" parent="." unique_id=1651289191 instance=ExtResource("1_xdnt5")]
 offset_left = 19.0

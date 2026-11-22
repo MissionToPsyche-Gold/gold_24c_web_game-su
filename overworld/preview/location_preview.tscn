@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://df6852x6kcwyl"]
+
+[ext_resource type="Script" uid="uid://kvapfscvijcr" path="res://overworld/preview/location_preview.gd" id="1_h5d7j"]
+
+[node name="LocationPreview" type="Control" unique_id=368256308]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_h5d7j")
+
+[node name="Label" type="Label" parent="." unique_id=927717774]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Location Preview Screen"
