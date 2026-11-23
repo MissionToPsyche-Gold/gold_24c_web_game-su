@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cwfb5hjs42ked"]
+
+[ext_resource type="Texture2D" uid="uid://cjk3yt3x4214p" path="res://assets/sprites/rocket_placeholder.png" id="1_o0wut"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_t6w2n"]
+radius = 48.0
+height = 192.0
+
+[node name="EarthRocket" type="RigidBody2D" unique_id=650099921]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1754707379]
+shape = SubResource("CapsuleShape2D_t6w2n")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=498203276]
+texture_filter = 1
+scale = Vector2(6, 6)
+texture = ExtResource("1_o0wut")
