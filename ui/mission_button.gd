@@ -1,0 +1,46 @@
+extends TextureButton
+
+# data/[location].tres
+@export var location_data: LocationData
+# Set to true to link to preview screen.
+@export var use_preview: bool = false
+# All locations redirect to same location preview screen
+@export_file("*.tscn") var preview_scene_path: String = "res://overworld/location_preview.tscn"
+# Scene for when use_preview is false or no LocationData is assigned
+@export var scene_name: String = "main_menu"
+
+
+# Click mask approach adapted from u/softgripper on r/godot:
+# https://www.reddit.com/r/godot/comments/1fpj0u2/
+func _ready() -> void:
+	if texture_normal:
+		var bitmap := BitMap.new()
+		bitmap.create_from_image_alpha(texture_normal.get_image(), 0.5)
+		texture_click_mask = bitmap
+	pivot_offset = size / 2
+
+
+func _on_pressed() -> void:
+	# Only open the preview screen if LocationData is assigned AND use preview is checked
+	if location_data != null and use_preview:
+		print("opening preview for: {0}".format([location_data.display_name]))
+		GameState.selected_location = location_data
+		get_tree().change_scene_to_file(preview_scene_path)
+	# Go directly to minigame (not impl.)
+	elif location_data != null and location_data.minigame_scene_path != "":
+		print("going directly to minigame: {0}".format([location_data.minigame_scene_path]))
+		get_tree().change_scene_to_file(location_data.minigame_scene_path)
+	# Else go to placeholder scene 
+	else:
+		print("going to scene: {0}".format([scene_name]))
+		get_tree().change_scene_to_file("res://{0}.tscn".format([scene_name]))
+
+
+func _on_mouse_entered() -> void:
+	modulate = Color(2.0, 2.0, 2.0)
+	scale = Vector2(1.1, 1.1)
+
+
+func _on_mouse_exited() -> void:
+	modulate = Color(1.0, 1.0, 1.0, 1.0)
+	scale = Vector2(1.0, 1.0)

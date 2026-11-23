@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://bgtiaa66jiqfc"]
+
+[ext_resource type="Texture2D" uid="uid://cwy05knw74ebv" path="res://assets/sprites/backgrounds/mars_placeholder.jpg" id="1_8ogo5"]
+[ext_resource type="PackedScene" uid="uid://cuvw7xyxo3qun" path="res://ui/return_button.tscn" id="1_xd78o"]
+[ext_resource type="PackedScene" uid="uid://dqq3cofwertlu" path="res://ui/text_box.tscn" id="2_8ogo5"]
+
+[node name="Node2D" type="Node2D" unique_id=1407172664]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1931152959]
+custom_minimum_size = Vector2(640, 360)
+offset_right = 640.0
+offset_bottom = 360.0
+texture = ExtResource("1_8ogo5")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button" parent="." unique_id=1651289191 instance=ExtResource("1_xd78o")]
+offset_left = 19.0
+offset_top = 312.0
+offset_right = 81.0
+offset_bottom = 343.0
+target_scene = "uid://cb66ux8nmsbc4"
+
+[node name="Label" type="Label" parent="." unique_id=76562206]
+offset_left = 260.0
+offset_top = 160.0
+offset_right = 363.0
+offset_bottom = 183.0
+text = "Mars Mission"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextBox" parent="." unique_id=1194535572 instance=ExtResource("2_8ogo5")]
+offset_left = 132.0
+offset_top = 253.0
+offset_right = 495.0
+offset_bottom = 353.0
+horizontal_alignment = 1
+text_options = Array[String](["Mars is home to the largest volcano in the solar system: Olympus Mons", "Mars has two tiny moons; Phobos and Deimos", "Mars is named after the Roman god Mars, who is the God of War!", "Mars is likely to be the first non-Earth planet humans will walk on!", "Mars may have had life on it, but currently is barren", "Mars is about 1.5x the distance from the sun as the sun is to Earth", "Mars has seasons just like Earth! They last longer due to the elliptical orbit of Mars", "Mars is red likely due to rust!", "Mars, while home to largest volcano, also has the longest valley, reaching from California to New York!"])
+is_random = true

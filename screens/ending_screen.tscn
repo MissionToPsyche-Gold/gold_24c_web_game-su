@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://bg0mqixdru5xb"]
+
+[ext_resource type="Script" uid="uid://bxntwiyhbsjlx" path="res://screens/ending_screen.gd" id="1_jt5y1"]
+[ext_resource type="Texture2D" uid="uid://c25m2h1q4tf20" path="res://assets/sprites/backgrounds/Psyche main menu.jpg" id="2_07gjh"]
+[ext_resource type="FontFile" uid="uid://k72vhmkoqk44" path="res://assets/fonts/GeistPixel.ttf" id="3_2asx4"]
+[ext_resource type="PackedScene" uid="uid://dqq3cofwertlu" path="res://ui/text_box.tscn" id="4_o3lvk"]
+[ext_resource type="PackedScene" uid="uid://cx60ifqdamcyx" path="res://ui/dialog_box.tscn" id="5_pisfb"]
+[ext_resource type="AudioStream" uid="uid://dejig3ri1jumj" path="res://assets/audio/music/ending_music.mp3" id="6_smhrk"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_waljl"]
+font = ExtResource("3_2asx4")
+
+[node name="EndingScreen" type="Control" unique_id=2042186308]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_jt5y1")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1766418585]
+layout_mode = 0
+offset_right = 1080.0
+offset_bottom = 1080.0
+texture = ExtResource("2_07gjh")
+stretch_mode = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1763446287]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=1708109678]
+layout_mode = 2
+text = "Congratulations, you reached Psyche!"
+label_settings = SubResource("LabelSettings_waljl")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextBox" parent="VBoxContainer" unique_id=1194535572 instance=ExtResource("4_o3lvk")]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_2asx4")
+horizontal_alignment = 1
+text_options = Array[String](["Psyche is an asteroid in the main asteroid belt between Mars and Jupiter!", "Psyche was discovered in 1852 by Italian astronomer Annibale de Gasparis.", "Psyche was the 16th asteroid ever discovered, so it's sometimes called 16 Psyche!", "Psyche is named after the Greek goddess of the soul, often shown with butterfly wings.", "Psyche is shaped like a lumpy potato, about 173 miles (280 km) across at its widest.", "Scientists think Psyche is a mix of rock and metal, with metal making up 30% to 60% of it!", "With its solar panels open, the Psyche spacecraft is about the size of a tennis court!", "Psyche's thrusters push out xenon gas that leaves a glowing blue trail!", "The Psyche spacecraft launched on a SpaceX Falcon Heavy rocket from Florida.", "The spacecraft will travel about 2.2 billion miles to reach Psyche", "The trip to Psyche takes about 6 years.", "In 2026, the spacecraft flew past Mars and used its gravity like a slingshot to speed up!", "The spacecraft should arrive at Psyche in 2029 and study it for about two years."])
+is_random = true
+
+[node name="NextFactButton" type="Button" parent="VBoxContainer" unique_id=829863997]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_2asx4")
+text = "Next Psyche Fact"
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=1251512843]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_2asx4")
+text = "Return to Main Menu"
+
+[node name="DialogBox" parent="." unique_id=1546748253 instance=ExtResource("5_pisfb")]
+layout_mode = 0
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1637273737]
+stream = ExtResource("6_smhrk")
+autoplay = true
+
+[connection signal="pressed" from="VBoxContainer/NextFactButton" to="VBoxContainer/TextBox" method="_on_next_fact_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_button_pressed"]
