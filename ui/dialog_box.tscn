@@ -1,12 +1,12 @@
 [gd_scene format=3 uid="uid://cx60ifqdamcyx"]
 
-[ext_resource type="Script" uid="uid://dghdofh7qsq8c" path="res://dialog_box.gd" id="1_xvd2c"]
+[ext_resource type="Script" uid="uid://dghdofh7qsq8c" path="res://ui/dialog_box.gd" id="1_xvd2c"]
 
 [node name="DialogBox" type="Control" unique_id=1546748253]
 layout_mode = 3
 anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_right = 263.0
+offset_bottom = 119.0
 script = ExtResource("1_xvd2c")
 
 [node name="Panel" type="Panel" parent="." unique_id=1754049947]
@@ -19,10 +19,19 @@ layout_mode = 0
 offset_right = 263.0
 offset_bottom = 119.0
 
-[node name="RichTextLabel" type="RichTextLabel" parent="Panel/VBoxContainer" unique_id=1195433945]
-custom_minimum_size = Vector2(73.9, 0)
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=663208814]
 layout_mode = 2
 size_flags_vertical = 3
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Panel/VBoxContainer/HBoxContainer" unique_id=1195433945]
+custom_minimum_size = Vector2(73.9, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="TextureRect" type="TextureRect" parent="Panel/VBoxContainer/HBoxContainer" unique_id=17088188]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
 
 [node name="Button" type="Button" parent="Panel/VBoxContainer" unique_id=476975851]
 layout_mode = 2
