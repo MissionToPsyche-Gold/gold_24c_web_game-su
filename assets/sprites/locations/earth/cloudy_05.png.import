@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c8345q03w347a"
-path="res://.godot/imported/cloudy_05.png-8c861b71ddc1fa25ad2905e4213683ab.ctex"
+path="res://.godot/imported/cloudy_05.png-ffb668f4d0505c25dd41148184e9e1ec.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/sprites/locations/earth/cloudy_05.png"
-dest_files=["res://.godot/imported/cloudy_05.png-8c861b71ddc1fa25ad2905e4213683ab.ctex"]
+dest_files=["res://.godot/imported/cloudy_05.png-ffb668f4d0505c25dd41148184e9e1ec.ctex"]
 
 [params]
 

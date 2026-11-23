@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://clvjyvlbbrwru"
-path="res://.godot/imported/dry_05.png-df7334823d007d7f36cc4d46bb4a6920.ctex"
+path="res://.godot/imported/dry_05.png-371c4cef0a538587d5fe92e76e9ea65e.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/sprites/locations/psyche/dry_05.png"
-dest_files=["res://.godot/imported/dry_05.png-df7334823d007d7f36cc4d46bb4a6920.ctex"]
+dest_files=["res://.godot/imported/dry_05.png-371c4cef0a538587d5fe92e76e9ea65e.ctex"]
 
 [params]
 

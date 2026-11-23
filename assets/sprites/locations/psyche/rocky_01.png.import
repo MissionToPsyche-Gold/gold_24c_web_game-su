@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://h8tle6fuk7jd"
-path="res://.godot/imported/rocky_01.png-7a923ba823276596d21f2b27c3a70ee5.ctex"
+path="res://.godot/imported/rocky_01.png-7f810d3f987d8c94d909b8a1b67fe4b2.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/sprites/locations/psyche/rocky_01.png"
-dest_files=["res://.godot/imported/rocky_01.png-7a923ba823276596d21f2b27c3a70ee5.ctex"]
+dest_files=["res://.godot/imported/rocky_01.png-7f810d3f987d8c94d909b8a1b67fe4b2.ctex"]
 
 [params]
 

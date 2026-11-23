@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bybym1m5248cd"
-path="res://.godot/imported/terrestrial_01.png-6ddd54e34881823c012bf85a27c3cf7c.ctex"
+path="res://.godot/imported/terrestrial_01.png-768ea77009d19964ebd2d00d4a931b0c.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/sprites/locations/earth/terrestrial_01.png"
-dest_files=["res://.godot/imported/terrestrial_01.png-6ddd54e34881823c012bf85a27c3cf7c.ctex"]
+dest_files=["res://.godot/imported/terrestrial_01.png-768ea77009d19964ebd2d00d4a931b0c.ctex"]
 
 [params]
 

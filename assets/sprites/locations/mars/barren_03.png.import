@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://pc2ftscer0y3"
-path="res://.godot/imported/barren_03.png-62cb1680088b94eca79946010189ef4b.ctex"
+path="res://.godot/imported/barren_03.png-96cb443299b71976df3df134e2eb1514.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/sprites/locations/mars/barren_03.png"
-dest_files=["res://.godot/imported/barren_03.png-62cb1680088b94eca79946010189ef4b.ctex"]
+dest_files=["res://.godot/imported/barren_03.png-96cb443299b71976df3df134e2eb1514.ctex"]
 
 [params]
 

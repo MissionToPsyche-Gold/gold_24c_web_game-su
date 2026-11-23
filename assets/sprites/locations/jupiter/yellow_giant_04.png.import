@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://5h6lp2v0omhq"
-path="res://.godot/imported/yellow_giant_04.png-0439fafe79a0cf9e74919bd16c6184dc.ctex"
+path="res://.godot/imported/yellow_giant_04.png-b5a89db9ec0090964b3c88f546119254.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/sprites/locations/jupiter/yellow_giant_04.png"
-dest_files=["res://.godot/imported/yellow_giant_04.png-0439fafe79a0cf9e74919bd16c6184dc.ctex"]
+dest_files=["res://.godot/imported/yellow_giant_04.png-b5a89db9ec0090964b3c88f546119254.ctex"]
 
 [params]
 

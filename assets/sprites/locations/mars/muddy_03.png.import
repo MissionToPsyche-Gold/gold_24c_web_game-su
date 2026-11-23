@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://n8uevf0u8k5a"
-path="res://.godot/imported/muddy_03.png-9d7fd9e5b67d5bd0b79f2ccd1e1a592a.ctex"
+path="res://.godot/imported/muddy_03.png-4ada8515954cd7618c136d5fa6130fe0.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/sprites/locations/mars/muddy_03.png"
-dest_files=["res://.godot/imported/muddy_03.png-9d7fd9e5b67d5bd0b79f2ccd1e1a592a.ctex"]
+dest_files=["res://.godot/imported/muddy_03.png-4ada8515954cd7618c136d5fa6130fe0.ctex"]
 
 [params]
 
