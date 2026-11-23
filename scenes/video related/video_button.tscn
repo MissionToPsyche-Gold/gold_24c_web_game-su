@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://d21jj6s7mi2hl"]
+
+[ext_resource type="Shader" uid="uid://ciqtrlgv7hkqt" path="res://Scripts/circle_shader.gdshader" id="1_ch7o5"]
+[ext_resource type="VideoStream" uid="uid://cnw45p2266c1x" path="res://assets/sprites/planets/Rotating-Mars.ogv" id="2_lje0q"]
+[ext_resource type="Script" uid="uid://bvoo2y1pqyr0k" path="res://Scripts/mission_video_button.gd" id="3_lje0q"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_l6p3o"]
+shader = ExtResource("1_ch7o5")
+
+[node name="Circular Video Player" type="VideoStreamPlayer" unique_id=1396926186]
+material = SubResource("ShaderMaterial_l6p3o")
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -540.0
+offset_top = -540.0
+offset_right = 540.0
+offset_bottom = 540.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.15, 0.15)
+pivot_offset = Vector2(590, 590)
+stream = ExtResource("2_lje0q")
+autoplay = true
+loop = true
+script = ExtResource("3_lje0q")
+
+[node name="Button" type="Button" parent="." unique_id=508641086]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -450.0
+offset_top = -450.0
+offset_right = 450.0
+offset_bottom = 450.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+flat = true
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
