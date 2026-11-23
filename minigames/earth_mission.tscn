@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://kxwy7ibwf1rk"]
+
+[ext_resource type="Texture2D" uid="uid://g43b505326am" path="res://assets/sprites/locations/earth/lush_03_512.png" id="1_x4n2v"]
+[ext_resource type="PackedScene" uid="uid://cwfb5hjs42ked" path="res://minigames/earth_rocket.tscn" id="2_fcv54"]
+[ext_resource type="Script" uid="uid://b2ngvvyeh7ied" path="res://minigames/altitude_camera.gd" id="3_m6t1w"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_7qk3d"]
+radius = 2435.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_b8w5m"]
+radius = 7680.0
+
+[node name="Earth" type="StaticBody2D" unique_id=919001526]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=918355572]
+shape = SubResource("CircleShape2D_7qk3d")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=400645817]
+texture_filter = 1
+scale = Vector2(10, 10)
+texture = ExtResource("1_x4n2v")
+
+[node name="GravityPoint" type="Area2D" parent="." unique_id=1151256633]
+gravity_space_override = 3
+gravity_point = true
+gravity_point_unit_distance = 2435.0
+gravity_point_center = Vector2(0, 0)
+gravity_direction = Vector2(0, 0)
+gravity = 500.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="GravityPoint" unique_id=850007381]
+shape = SubResource("CircleShape2D_b8w5m")
+
+[node name="Rocket" parent="." unique_id=650099921 instance=ExtResource("2_fcv54")]
+position = Vector2(0, -2483)
+
+[node name="Camera2D" type="Camera2D" parent="Rocket" unique_id=1720384956 node_paths=PackedStringArray("planet")]
+script = ExtResource("3_m6t1w")
+planet = NodePath("../..")
