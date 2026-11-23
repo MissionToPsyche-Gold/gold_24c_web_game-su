@@ -1,9 +1,18 @@
 [gd_scene format=3 uid="uid://bgtiaa66jiqfc"]
 
+[ext_resource type="Texture2D" uid="uid://cwy05knw74ebv" path="res://assets/sprites/backgrounds/mars_placeholder.jpg" id="1_8ogo5"]
 [ext_resource type="PackedScene" uid="uid://cuvw7xyxo3qun" path="res://ui/return_button.tscn" id="1_xd78o"]
 [ext_resource type="PackedScene" uid="uid://dqq3cofwertlu" path="res://ui/text_box.tscn" id="2_8ogo5"]
 
 [node name="Node2D" type="Node2D" unique_id=1407172664]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1931152959]
+custom_minimum_size = Vector2(640, 360)
+offset_right = 640.0
+offset_bottom = 360.0
+texture = ExtResource("1_8ogo5")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="Button" parent="." unique_id=1651289191 instance=ExtResource("1_xd78o")]
 offset_left = 19.0
