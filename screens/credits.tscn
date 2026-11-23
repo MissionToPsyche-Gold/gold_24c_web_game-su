@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://y5gs20paad2r"]
+
+[ext_resource type="Texture2D" uid="uid://c25m2h1q4tf20" path="res://assets/sprites/backgrounds/Psyche main menu.jpg" id="1_2ckv8"]
+[ext_resource type="PackedScene" uid="uid://cuvw7xyxo3qun" path="res://ui/return_button.tscn" id="2_0ctdu"]
+[ext_resource type="FontFile" uid="uid://k72vhmkoqk44" path="res://assets/fonts/GeistPixel.ttf" id="3_font"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2fbfq"]
+texture = ExtResource("1_2ckv8")
+expand_margin_left = 1488.0
+expand_margin_top = 579.0
+expand_margin_right = 558.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+region_rect = Rect2(-0.79992676, 58.50003, 1080, 939.6001)
+
+[node name="Credits" type="Control" unique_id=1132152900]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="." unique_id=229994083]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(100, 150)
+offset_transform_scale = Vector2(0.5, 0.5)
+theme_override_styles/panel = SubResource("StyleBoxTexture_2fbfq")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1644666315]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -193.5
+offset_top = -173.5
+offset_right = 206.5
+offset_bottom = 484.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 12
+
+[node name="AboutText" type="Label" parent="VBoxContainer" unique_id=772788101]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 15
+text = "Development Team
+Cole Beach
+Angela Han
+Michael Williams
+William Renfro
+
+Special Thanks
+NASA Psyche Mission
+Arizona State University
+
+Made with Godot Engine
+Psyche images: NASA/JPL-Caltech/ASU"
+autowrap_mode = 3
+
+[node name="ReturnButton" parent="VBoxContainer" unique_id=1651289191 instance=ExtResource("2_0ctdu")]
+layout_mode = 2
+target_scene = "uid://csarfdqtsqdlb"

@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://df6852x6kcwyl"]
+
+[ext_resource type="Script" uid="uid://kvapfscvijcr" path="res://overworld/preview/location_preview.gd" id="1_h5d7j"]
+
+[node name="LocationPreview" type="Control" unique_id=368256308]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_h5d7j")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1251651749]
+custom_minimum_size = Vector2(640, 360)
+layout_mode = 1
+offset_right = 640.0
+offset_bottom = 360.0
+expand_mode = 1
+stretch_mode = 6
+
+[node name="PlanetPreview" type="TextureRect" parent="." unique_id=350512076]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="InfoPanel" type="VBoxContainer" parent="." unique_id=185856735]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -97.0
+offset_top = -42.5
+offset_right = 97.0
+offset_bottom = 42.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DescriptionLabel" type="Label" parent="InfoPanel" unique_id=303874489]
+layout_mode = 2
+text = "Description placeholder.."
+horizontal_alignment = 1
+
+[node name="TitleLabel" type="Label" parent="InfoPanel" unique_id=927717774]
+layout_mode = 2
+text = "Title placeholder.."
+
+[node name="StartButton" type="Button" parent="InfoPanel" unique_id=1222114282]
+layout_mode = 2
+text = "Start Mission"
