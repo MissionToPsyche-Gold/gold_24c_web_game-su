@@ -1,9 +1,20 @@
 [gd_scene format=3 uid="uid://b7ylkilexwuel"]
 
 [ext_resource type="PackedScene" uid="uid://cuvw7xyxo3qun" path="res://ui/return_button.tscn" id="1_0k8yf"]
+[ext_resource type="Texture2D" uid="uid://u5oey1o7eo84" path="res://assets/sprites/backgrounds/jupiter_placeholder.jpg" id="1_adlkg"]
 [ext_resource type="PackedScene" uid="uid://dqq3cofwertlu" path="res://ui/text_box.tscn" id="2_hymlk"]
 
 [node name="Node2D" type="Node2D" unique_id=1125904588]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=693746654]
+offset_left = -85.0
+offset_top = -78.0
+offset_right = 555.0
+offset_bottom = 282.0
+scale = Vector2(1.3599999, 1.3599999)
+texture = ExtResource("1_adlkg")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="Button" parent="." unique_id=1651289191 instance=ExtResource("1_0k8yf")]
 offset_left = 11.0
