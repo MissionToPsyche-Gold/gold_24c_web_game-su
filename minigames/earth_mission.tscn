@@ -3,13 +3,17 @@
 [ext_resource type="Texture2D" uid="uid://g43b505326am" path="res://assets/sprites/locations/earth/lush_03_512.png" id="1_x4n2v"]
 [ext_resource type="PackedScene" uid="uid://cwfb5hjs42ked" path="res://minigames/earth_rocket.tscn" id="2_fcv54"]
 [ext_resource type="Script" uid="uid://b2ngvvyeh7ied" path="res://minigames/altitude_camera.gd" id="3_m6t1w"]
-[ext_resource type="Texture2D" uid="uid://21hr33tghkrv" path="res://assets/sprites/backgrounds/overworld_background.png" id="4_bg7sk"]
+[ext_resource type="Texture2D" uid="uid://21hr33tghkrv" path="res://assets/sprites/backgrounds/overworld_background.png" id="4_n3c6w"]
+[ext_resource type="PackedScene" uid="uid://cuvw7xyxo3qun" path="res://ui/return_button.tscn" id="5_q4h8v"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_7qk3d"]
 radius = 1950.0
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_b8w5m"]
 radius = 6400.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x7m2p"]
+size = Vector2(2000, 20)
 
 [node name="Earth" type="StaticBody2D" unique_id=919001526]
 
@@ -22,7 +26,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("4_bg7sk")
+texture = ExtResource("4_n3c6w")
 expand_mode = 1
 stretch_mode = 6
 
@@ -40,14 +44,34 @@ gravity_point = true
 gravity_point_unit_distance = 1950.0
 gravity_point_center = Vector2(0, 0)
 gravity_direction = Vector2(0, 0)
-gravity = 150.0
+gravity = 50.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="GravityPoint" unique_id=850007381]
 shape = SubResource("CircleShape2D_b8w5m")
 
 [node name="Rocket" parent="." unique_id=650099921 instance=ExtResource("2_fcv54")]
-position = Vector2(0, -1970)
+position = Vector2(0, -1960)
 
 [node name="Camera2D" type="Camera2D" parent="Rocket" unique_id=1720384956 node_paths=PackedStringArray("planet")]
 script = ExtResource("3_m6t1w")
 planet = NodePath("../..")
+
+[node name="VictoryTrigger" type="Area2D" parent="." unique_id=1764093218]
+position = Vector2(0, -2070)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="VictoryTrigger" unique_id=391845027]
+shape = SubResource("RectangleShape2D_x7m2p")
+
+[node name="VictoryHUD" type="CanvasLayer" parent="." unique_id=1327584906]
+visible = false
+
+[node name="ReturnButton" parent="VictoryHUD" unique_id=1046283517 instance=ExtResource("5_q4h8v")]
+offset_left = 215.0
+offset_top = 60.0
+offset_right = 425.0
+offset_bottom = 84.0
+theme_override_font_sizes/font_size = 24
+text = "Mission Complete!"
+target_scene = "uid://cb66ux8nmsbc4"
+
+[connection signal="body_entered" from="VictoryTrigger" to="VictoryHUD" method="show" unbinds=1]
