@@ -30,6 +30,16 @@ text = "Earth Orbit Mission"
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="StartButton" parent="." unique_id=862471395 instance=ExtResource("1_jo5kq")]
+offset_left = 254.0
+offset_top = 198.0
+offset_right = 414.0
+offset_bottom = 222.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 24
+text = "Start Mission"
+target_scene = "uid://kxwy7ibwf1rk"
+
 [node name="TextBox" parent="." unique_id=1194535572 instance=ExtResource("2_et8ov")]
 offset_left = 167.0
 offset_top = 246.0
