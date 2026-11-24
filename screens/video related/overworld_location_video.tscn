@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dm2h4g5qfvumc"]
+
+[ext_resource type="PackedScene" uid="uid://d21jj6s7mi2hl" path="res://scenes/video related/video_button.tscn" id="1_npev3"]
+
+[node name="OverworldLocation" type="Node2D" unique_id=920410146]
+modulate = Color(1.353256, 1.353256, 1.353256, 1)
+
+[node name="Circular Video Player" parent="." unique_id=1396926186 instance=ExtResource("1_npev3")]
