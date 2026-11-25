@@ -12,16 +12,29 @@ extends Control
 
 func _ready() -> void:
 	pivot_offset = size / 2
+	DialogSignals.overworld_locations_introduced.connect(_on_overworld_locations_introduced)
 
-
-func _on_mouse_entered() -> void:
+func _highlight():
 	modulate = Color(2.0, 2.0, 2.0)
 	scale = Vector2(0.18, 0.18)
 
-
-func _on_mouse_exited() -> void:
+func _reset_highlight():
 	modulate = Color(1.0, 1.0, 1.0, 1.0)
 	scale = Vector2(0.15, 0.15)
+
+func _on_overworld_locations_introduced():
+	_highlight()
+	
+	await get_tree().create_timer(1.0).timeout
+	
+	_reset_highlight()
+
+func _on_mouse_entered() -> void:
+	_highlight()
+
+
+func _on_mouse_exited() -> void:
+	_reset_highlight()
 
 
 func _on_button_pressed() -> void:

@@ -1,0 +1,3 @@
+extends Node
+
+signal overworld_locations_introduced
