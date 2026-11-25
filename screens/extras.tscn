@@ -3,7 +3,6 @@
 [ext_resource type="Script" uid="uid://bcaxxet5dv0n" path="res://screens/extras.gd" id="1_xs1if"]
 [ext_resource type="Texture2D" uid="uid://c25m2h1q4tf20" path="res://assets/sprites/backgrounds/Psyche main menu.jpg" id="2_iqkc7"]
 [ext_resource type="FontFile" uid="uid://k72vhmkoqk44" path="res://assets/fonts/GeistPixel.ttf" id="3_chi0u"]
-[ext_resource type="AudioStream" uid="uid://datoeu6a5b65n" path="res://assets/audio/music/main_menu_music.mp3" id="4_w345g"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ktqes"]
 texture = ExtResource("2_iqkc7")
@@ -141,10 +140,6 @@ theme_override_colors/font_color = Color(12.555405, 11.631214, 11.691538, 1)
 theme_override_font_sizes/font_size = 32
 text = "NASA Psyche Web Game"
 label_settings = SubResource("LabelSettings_7ih5t")
-
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=924458876]
-stream = ExtResource("4_w345g")
-autoplay = true
 
 [connection signal="pressed" from="VBoxContainer/AboutButton" to="." method="_on_about_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/CreditsButton" to="." method="_on_credits_button_pressed"]
