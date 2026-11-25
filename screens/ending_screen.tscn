@@ -5,7 +5,6 @@
 [ext_resource type="FontFile" uid="uid://k72vhmkoqk44" path="res://assets/fonts/GeistPixel.ttf" id="3_2asx4"]
 [ext_resource type="PackedScene" uid="uid://dqq3cofwertlu" path="res://ui/text_box.tscn" id="4_o3lvk"]
 [ext_resource type="PackedScene" uid="uid://cx60ifqdamcyx" path="res://ui/dialog_box.tscn" id="5_pisfb"]
-[ext_resource type="AudioStream" uid="uid://dejig3ri1jumj" path="res://assets/audio/music/ending_music.mp3" id="6_smhrk"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_waljl"]
 font = ExtResource("3_2asx4")
@@ -67,10 +66,6 @@ text = "Return to Main Menu"
 
 [node name="DialogBox" parent="." unique_id=1546748253 instance=ExtResource("5_pisfb")]
 layout_mode = 0
-
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1637273737]
-stream = ExtResource("6_smhrk")
-autoplay = true
 
 [connection signal="pressed" from="VBoxContainer/NextFactButton" to="VBoxContainer/TextBox" method="_on_next_fact_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_button_pressed"]

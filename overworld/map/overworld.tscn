@@ -7,7 +7,6 @@
 [ext_resource type="Resource" uid="uid://bntvemdgwq7x2" path="res://data/mars.tres" id="6_k8g2n"]
 [ext_resource type="PackedScene" uid="uid://bsolmtou7uc7v" path="res://overworld/map/player_ship.tscn" id="7_fkyvp"]
 [ext_resource type="VideoStream" uid="uid://b36aw3ac4i866" path="res://assets/sprites/locations/Rotating-Earth.ogv" id="9_255p0"]
-[ext_resource type="AudioStream" uid="uid://dtj6ffywrirt8" path="res://assets/audio/music/overworld_music.mp3" id="9_e184d"]
 [ext_resource type="VideoStream" uid="uid://bux681cu2bh4n" path="res://assets/sprites/locations/Rotating-Jupiter.ogv" id="9_lsky2"]
 [ext_resource type="PackedScene" uid="uid://dm2h4g5qfvumc" path="res://screens/video related/overworld_location_video.tscn" id="9_nesqq"]
 [ext_resource type="VideoStream" uid="uid://cp5cr2yuviah4" path="res://assets/sprites/locations/Rotating-Moon.ogv" id="9_rklxl"]
@@ -25,10 +24,6 @@ centered = false
 [node name="PlayerShip" parent="." unique_id=1469020514 instance=ExtResource("7_fkyvp")]
 z_index = 1
 position = Vector2(130, 182)
-
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=559260694]
-stream = ExtResource("9_e184d")
-autoplay = true
 
 [node name="Earth" parent="." unique_id=920410146 instance=ExtResource("9_nesqq")]
 position = Vector2(130, 250)
