@@ -1,0 +1,55 @@
+{
+	"earth": [
+		"The Earth has thousands of satellites orbiting all at once, many being man-made and millions being smaller than a tennis ball",
+		"The International Space Station orbits Earth roughly every 90 minutes!",
+		"There are 4 primary types of orbit: Low, Medium, High and Sun-Synchronous",
+		"Not all orbits are circles, some are elliptical!"
+	],
+	"moon": [
+		"Footprints from the moon landing can still be seen to this day!",
+		"The moon always faces the Earth, which means it is tidally locked!",
+		"The moon is theorized to be the aftermath of a large collision between Earth and another planet!",
+		"Moonlight is actually just sunlight bouncing off the moon",
+		"The distance between the Earth and the Moon could house 30 Earth sized planets shoulder-to-shoulder!",
+		"The Moon orbits the Earth every 27 Earth days, but since the Earth is moving too, it appears to be 29 days from Earth's perspective",
+		"The Moon is covered in what is essentially rubble, ranging from boulders to dust. This is known as lunar regolith!",
+		"The Moon can be up to 260 degrees Fahrenheit while in the sun and -280 degrees when in shade"
+	],
+	"mars": [
+		"Mars is home to the largest volcano in the solar system: Olympus Mons",
+		"Mars has two tiny moons; Phobos and Deimos",
+		"Mars is named after the Roman god Mars, who is the God of War!",
+		"Mars is likely to be the first non-Earth planet humans will walk on!",
+		"Mars may have had life on it, but currently is barren",
+		"Mars is about 1.5x the distance from the sun as the sun is to Earth",
+		"Mars has seasons just like Earth! They last longer due to the elliptical orbit of Mars",
+		"Mars is red likely due to rust!",
+		"Mars, while home to largest volcano, also has the longest valley, reaching from California to New York!"
+	],
+	"jupiter": [
+		"Jupiter, contrary to it's gaseous nature, has a solid core!",
+		"Jupiter has a ludicrous 115 moons!",
+		"Roughly 1300 Earths can fit inside Jupiter!",
+		"Jupiter is about fives times farther from the sun than we are!",
+		"Jupiter has 10-hour days!",
+		"Jupiter takes 12 Earth years to orbit the sun!",
+		"Although faint, Jupiter has rings just like Saturn!",
+		"Jupiter has all the ingredients to make a star, but isn't quite big enough",
+		"The big red spot on Jupiter is a storm twice as wide as Earth and has been there for at least 300 years!"
+	],
+	"psyche": [
+		"Psyche is an asteroid in the main asteroid belt between Mars and Jupiter!",
+		"Psyche was discovered in 1852 by Italian astronomer Annibale de Gasparis.",
+		"Psyche was the 16th asteroid ever discovered, so it's sometimes called 16 Psyche!",
+		"Psyche is named after the Greek goddess of the soul, often shown with butterfly wings.",
+		"Psyche is shaped like a lumpy potato, about 173 miles (280 km) across at its widest.",
+		"Scientists think Psyche is a mix of rock and metal, with metal making up 30% to 60% of it!",
+		"With its solar panels open, the Psyche spacecraft is about the size of a tennis court!",
+		"Psyche's thrusters push out xenon gas that leaves a glowing blue trail!",
+		"The Psyche spacecraft launched on a SpaceX Falcon Heavy rocket from Florida.",
+		"The spacecraft will travel about 2.2 billion miles to reach Psyche",
+		"The trip to Psyche takes about 6 years.",
+		"In 2026, the spacecraft flew past Mars and used its gravity like a slingshot to speed up!",
+		"The spacecraft should arrive at Psyche in 2029 and study it for about two years."
+	]
+}
