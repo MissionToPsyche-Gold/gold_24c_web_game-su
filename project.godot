@@ -19,10 +19,10 @@ config/icon="res://icon.svg"
 
 TopBar="*uid://cimkky8x4qais"
 PauseMenu="*uid://ds2nx5p3cjw7d"
-FadeTransition="*uid://due5sg7t8cvfh"
 GameState="*uid://ctuqh810fm883"
 DialogSignals="*uid://b257mgn25cv8l"
 DialogStorage="*uid://bwd16ffb682og"
+FadeTransition="*uid://due5sg7t8cvfh"
 
 [display]
 
@@ -31,6 +31,10 @@ window/size/viewport_height=360
 window/size/mode=2
 window/stretch/mode="viewport"
 window/stretch/aspect="expand"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/gdUnit4/plugin.cfg")
 
 [physics]
 
