@@ -38,3 +38,13 @@ func resume() -> void:
 
 func _on_main_menu_button_pressed() -> void:
 	get_tree().change_scene_to_file("res://screens/main_menu.tscn")
+	
+
+#Currently updates volume
+func _process(delta: float) -> void:
+	volume_update()
+
+#Sends data from audio bar to audio manager
+func volume_update():
+	var music_volume = $"Popup/CenterContainer/Panel/VBoxContainer/Music Bar"
+	AudioManager.music_volume = music_volume.value

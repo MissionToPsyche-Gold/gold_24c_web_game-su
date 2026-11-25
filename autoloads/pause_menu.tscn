@@ -57,8 +57,21 @@ layout_mode = 2
 [node name="Label" type="Label" parent="Popup/CenterContainer/Panel/VBoxContainer" unique_id=1699465676]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3_npydk")
-text = "game is paused!"
+text = "Game is paused!"
 horizontal_alignment = 1
+
+[node name="Music Label" type="Label" parent="Popup/CenterContainer/Panel/VBoxContainer" unique_id=225528671]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_npydk")
+text = "
+Music Volume"
+horizontal_alignment = 1
+
+[node name="Music Bar" type="HScrollBar" parent="Popup/CenterContainer/Panel/VBoxContainer" unique_id=171776208]
+layout_mode = 2
+min_value = -40.0
+max_value = 0.0
+value = -20.0
 
 [node name="MainMenuButton" type="Button" parent="Popup/CenterContainer/Panel/VBoxContainer" unique_id=1232796585]
 layout_mode = 2
@@ -66,7 +79,8 @@ theme_override_colors/font_pressed_color = Color(0.9372549, 0.34509805, 0.392156
 theme_override_colors/font_hover_color = Color(0.9764706, 0.62352943, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(0.9607843, 0.49019608, 0.19215687, 1)
 theme_override_fonts/font = ExtResource("3_npydk")
-text = "main menu"
+text = "
+Main menu"
 flat = true
 
 [connection signal="pressed" from="Popup/CenterContainer/Panel/VBoxContainer/MainMenuButton" to="." method="_on_main_menu_button_pressed"]
