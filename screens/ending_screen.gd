@@ -4,11 +4,13 @@ extends Control
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	var lines: Array[String] = [
-		"You have reached the Psyche Asteroid!",
-		"Thanks for playing!"
+	var entries: Array[DialogEntry] = [
+		DialogEntry.new("robot", [
+			"You have reached the Psyche Asteroid!",
+			"Thanks for playing!"
+		])
 	]
-	dialog_box.start(lines)
+	dialog_box.start(entries)
 
 
 

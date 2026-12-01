@@ -24,10 +24,10 @@ buses/default_bus_layout="uid://blkyf1nwv2v50"
 TopBar="*uid://cimkky8x4qais"
 PauseMenu="*uid://ds2nx5p3cjw7d"
 GameState="*uid://ctuqh810fm883"
+FadeTransition="*uid://due5sg7t8cvfh"
 AudioManager="*uid://dx75twin7nb1y"
 DialogSignals="*uid://b257mgn25cv8l"
 DialogStorage="*uid://bwd16ffb682og"
-FadeTransition="*uid://due5sg7t8cvfh"
 
 [display]
 
